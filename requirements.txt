@@ -1,0 +1,6 @@
+torch
+torchaudio
+chatterbox-tts
+requests
+numpy
+setuptools
